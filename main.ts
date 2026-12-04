@@ -10,10 +10,9 @@ Malam ini toplesnya kosong. Anak-anak kampung sudah pindah ke kota, taman sepi, 
 
 Ia menuang tawa itu ke bulan. Bulan menyala lebih terang dari biasanya, dan dari cahayanya turun gerimis berwarna emas. Di bawah, satu jendela rumah tua menyala. Seorang anak kecil melambai.
 
-Pak Tua tersenyum. Besok ia akan mulai mengumpulkan lagi — bukan tawa anak-anak, tapi cerita. Karena cerita, katanya, adalah tawa yang bisa disimpan lebih lama.`;
+Pak Tua tersenyum, lututnya berhenti gemetar. Besok ia mulai mengumpulkan lagi — bukan tawa anak-anak, tapi cerita. Karena cerita, katanya, adalah tawa yang bisa disimpan lebih lama.`;
+
+if ([...story].length > 1000) throw new Error(`story is ${[...story].length} chars, gate is 1000`);
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", story, "utf8");
-
-console.log(story);
-console.log("chars:", [...story].length);
